@@ -1,0 +1,1 @@
+Start streamingplatform. The platform asks the user to either login with an existing user or to make a new user with a username and password
